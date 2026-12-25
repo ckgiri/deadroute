@@ -1,0 +1,40 @@
+{
+  "name": "deadroute",
+  "version": "1.0.0",
+  "description": "Find broken internal links, unreachable pages and pages buried too deep in a built Next.js or static site.",
+  "type": "module",
+  "bin": {
+    "deadroute": "cli.js"
+  },
+  "exports": "./index.js",
+  "files": [
+    "cli.js",
+    "index.js"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "prepublishOnly": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "nextjs",
+    "app-router",
+    "broken-links",
+    "orphan-pages",
+    "internal-links",
+    "seo",
+    "ci"
+  ],
+  "author": "CK Giri (https://github.com/ckgiri)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ckgiri/deadroute.git"
+  },
+  "homepage": "https://github.com/ckgiri/deadroute#readme",
+  "bugs": {
+    "url": "https://github.com/ckgiri/deadroute/issues"
+  }
+}
